@@ -54,9 +54,8 @@ const [showCard, setShowCard] = useState(false);
   // BACKEND API
   // =====================================================
 
-  const API_URL = "http://localhost:8081/api/books";
-
-  const STUDENT_API_URL = "http://localhost:8081/api/students";
+const API_URL = "https://library-management-system-mls1.onrender.com/api/books";
+  const STUDENT_API_URL = "https://library-management-system-mls1.onrender.com/api/students";
 
 
   // =====================================================
@@ -222,7 +221,7 @@ const [showCard, setShowCard] = useState(false);
     try {
 
       await axios.put(
-        `http://localhost:8081/api/students/${editingStudentId}`,
+        `https://library-management-system-mls1.onrender.com/api/students/${editingStudentId}`,
         updatedStudent
       );
 
@@ -290,7 +289,7 @@ const [showCard, setShowCard] = useState(false);
     try {
 
       await axios.delete(
-        `http://localhost:8081/api/students/${id}`
+        `https://library-management-system-mls1.onrender.com/api/students/${id}`
       );
 
       alert(
@@ -476,7 +475,7 @@ const [showCard, setShowCard] = useState(false);
     try {
 
       await axios.post(
-        "http://localhost:8081/api/issues",
+        "https://library-management-system-mls1.onrender.com/api/issues",
         issueData
       );
 
@@ -539,7 +538,8 @@ const [showCard, setShowCard] = useState(false);
     try {
 
       await axios.put(
-        `http://localhost:8081/api/issues/return?studentName=${encodeURIComponent(studentName)}&bookId=${selectedBookId}`
+        `https://library-management-system-mls1.onrender.com
+/api/issues/return?studentName=${encodeURIComponent(studentName)}&bookId=${selectedBookId}`
       );
 
       alert(
